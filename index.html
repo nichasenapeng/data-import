@@ -620,37 +620,37 @@ body{
   <!-- KPI Row -->
   <div class="kpi-row">
     <div class="kpi">
-      <div class="kpi-lbl">AUG 2026 Total Export</div>
-      <div class="kpi-val" style="color:#3b82f6">451,928 <span class="kpi-unit">MT</span></div>
-      <div class="kpi-avg">US$ 891M FOB</div>
+      <div class="kpi-lbl">SEP 2026 Total Export</div>
+      <div class="kpi-val" style="color:#3b82f6">452,274 <span class="kpi-unit">MT</span></div>
+      <div class="kpi-avg">US$ 858M FOB</div>
       <div class="kpi-d nu">—</div>
     </div>
     <div class="kpi">
-      <div class="kpi-lbl">Y2026 Accum. (JAN–AUG)</div>
-      <div class="kpi-val" style="color:#22c55e">3,582,600 <span class="kpi-unit">MT</span></div>
-      <div class="kpi-avg">US$ 6,758M FOB</div>
-      <div class="kpi-d up">▲ Pace +14.8% vs 2025</div>
+      <div class="kpi-lbl">Y2026 Accum. (JAN–SEP)</div>
+      <div class="kpi-val" style="color:#22c55e">4,034,536 <span class="kpi-unit">MT</span></div>
+      <div class="kpi-avg">US$ 7,615M FOB</div>
+      <div class="kpi-d up">▲ Pace +13.0% vs 2025</div>
     </div>
     <div class="kpi">
-      <div class="kpi-lbl">Japan — AUG 2026</div>
-      <div class="kpi-val" style="color:#06b6d4">41,182 <span class="kpi-unit">MT</span></div>
-      <div class="kpi-avg">Rank #2 · US$ 107.0M</div>
-      <div class="kpi-d up">▲ +36.7% vs AUG 2025</div>
+      <div class="kpi-lbl">Japan — SEP 2026</div>
+      <div class="kpi-val" style="color:#06b6d4">33,126 <span class="kpi-unit">MT</span></div>
+      <div class="kpi-avg">Rank #2 · US$ 80.3M</div>
+      <div class="kpi-d dn">▼ −8.6% vs SEP 2025</div>
     </div>
     <div class="kpi">
       <div class="kpi-lbl">Japan — Y2026 Accum.</div>
-      <div class="kpi-val" style="color:#f59e0b">319,401 <span class="kpi-unit">MT</span></div>
-      <div class="kpi-avg">Rank #2 · US$ 829.7M</div>
-      <div class="kpi-d up">▲ +18.4% vs 2025</div>
+      <div class="kpi-val" style="color:#f59e0b">352,552 <span class="kpi-unit">MT</span></div>
+      <div class="kpi-avg">Rank #2 · US$ 910.1M</div>
+      <div class="kpi-d up">▲ +15.2% vs 2025</div>
     </div>
   </div>
 
   <!-- Top 15 Importers -->
   <div class="card">
-    <div class="card-ttl">Top 15 Importers — AUG 2026 vs Y2026 Accumulated</div>
+    <div class="card-ttl">Top 15 Importers — SEP 2026 vs Y2026 Accumulated</div>
     <div class="card-sub">NW (Tons) · Source: Ministry of Development, Industry &amp; Trade — Comex Stat</div>
     <div class="leg">
-      <div class="leg-i"><div class="leg-d" style="background:#93c5fd"></div>AUG 2026 (MT)</div>
+      <div class="leg-i"><div class="leg-d" style="background:#93c5fd"></div>SEP 2026 (MT)</div>
       <div class="leg-i"><div class="leg-d" style="background:#fde68a"></div>Y2026 Accum. (MT)</div>
     </div>
     <div class="h290"><canvas id="c-ex-top"></canvas></div>
@@ -658,14 +658,14 @@ body{
 
   <!-- Japan Product Breakdown -->
   <div class="card">
-    <div class="card-ttl">Japan — Product Breakdown (AUG 2026)</div>
+    <div class="card-ttl">Japan — Product Breakdown (SEP 2026)</div>
     <div class="card-sub">NW (KG) · Top products shipped to Japan</div>
     <div class="h290"><canvas id="c-ex-jprod"></canvas></div>
   </div>
 
   <!-- Japan by State heatmap style table -->
   <div class="card">
-    <div class="card-ttl">Shipping Volume to Japan by State (JAN – AUG 2026)</div>
+    <div class="card-ttl">Shipping Volume to Japan by State (FEB – SEP 2026)</div>
     <div class="card-sub">Volume (Tons) · Brazilian states contributing to Japan exports</div>
     <div style="overflow-x:auto">
       <table id="tbl-state" style="width:100%;border-collapse:collapse;font-family:'IBM Plex Sans Thai',sans-serif;font-size:12px"></table>
@@ -1546,30 +1546,30 @@ function _gsApply(g){
 }
 
 // ── TAB 6 DATA ──
-var EX_TOP15_NAMES=['China','Japan','UAE','Saudi Arabia','South Africa','Philippines','Mexico','South Korea','EU','Singapore','Ghana','Angola','Qatar','Oman','Kuwait'];
-var EX_APR26=[50988119,41182482,44132911,35194835,25589526,15739259,14381906,17328369,23949028,12943803,10734050,14171859,7015449,4193205,8889222];  // ยอดเดือน AUG'26 (kg)
-var EX_ACC26=[379756327,319401281,296324969,288679607,236956712,175341960,153924740,139278598,126553828,102221923,80896255,75348121,69006699,64689380,64104648];  // สะสม ม.ค.–ส.ค. 2026 (kg)
+var EX_TOP15_NAMES=['China','Japan','UAE','Saudi Arabia','South Africa','Philippines','Mexico','South Korea','EU','Singapore','Ghana','Angola','Qatar','Kuwait','Oman'];
+var EX_APR26=[40924752,33125775,45751499,38356675,29182059,13575129,16765176,12928853,20524868,11437235,9995532,12284590,9843149,9633287,6294196];  // ยอดเดือน SEP'26 (kg)
+var EX_ACC26=[420490927,352551586,342103468,327037114,266057771,188917089,170689916,152207451,147030546,113686158,90891787,87810641,78849848,73713437,70983576];  // สะสม ม.ค.–ก.ย. 2026 (kg)
 
-// Japan Products AUG2026 (KG)
-var JPROD_LABELS=['Boneless Thighs/Drumsticks','WOG Frozen','Other Offal','Bone-in Wings','Gizzards','Other Bone-in','Boneless Breasts','Bone-in Thighs','Other Boneless','Chicken Livers'];
-var JPROD_KG=[37524159,1186442,812400,375996,375492,341285,230533,158390,124056,29625];
+// Japan Products SEP2026 (KG)
+var JPROD_LABELS=['Boneless Thighs/Drumsticks','WOG Frozen','Other Offal','Bone-in Wings','Gizzards','Other Bone-in','Other Boneless','Boneless Breasts','Bone-in Thighs','Chicken Feet/Paws'];
+var JPROD_KG=[29837292,1079986,641532,449874,309345,254604,185988,144416,127150,95225];
 
 // Japan by State
 var STATE_NAMES=['PR (Paraná)','SC (Santa Catarina)','RS (Rio Grande do Sul)','MS (Mato Grosso do Sul)','GO (Goiás)','SP (São Paulo)','MG (Minas Gerais)','MT (Mato Grosso)','DF (Distrito Federal)','Other States + PE'];
-var STATE_MONTHS=['JAN\'26','FEB\'26','MAR\'26','APR\'26','MAY\'26','JUN\'26','JUL\'26','AUG\'26'];
+var STATE_MONTHS=['FEB\'26','MAR\'26','APR\'26','MAY\'26','JUN\'26','JUL\'26','AUG\'26','SEP\'26'];
 var STATE_DATA=[
-  [8148.99,16129.82,14433.19,15914.34,16424.53,17103.54,11436.07,12007.66],
-  [9063.63,9342.75,10815.93,11200.10,11972.71,11325.56,11738.98,13218.73],
-  [3118.77,3185.78,4899.56,3757.44,2793.92,5242.40,4079.31,5161.62],
-  [1628.23,3123.82,3211.87,3024.14,3074.48,2899.73,2429.20,2421.22],
-  [2714.48,1841.93,2616.46,2908.42,3149.52,3231.77,1843.52,2550.50],
-  [1857.36,1856.39,3112.01,2368.61,2588.85,3459.94,3708.69,2854.04],
-  [1125.69,960.07,1320.32,983.78,1175.48,1319.48,1021.44,960.00],
-  [752.12,552.13,398.80,742.82,704.04,814.16,916.04,1128.43],
-  [724.61,893.11,1002.07,833.86,997.76,1001.11,1057.30,856.06],
-  [24.12,24.09,24.76,24.02,24.10,0.61,25.19,24.23]
+  [16129.82,14433.19,15914.34,16424.53,17103.54,11436.07,12007.66,9006.69],
+  [9342.75,10815.93,11200.10,11972.71,11325.56,11738.98,13218.73,12560.71],
+  [3185.78,4899.56,3757.44,2793.92,5242.40,4079.31,5161.62,4058.43],
+  [3123.82,3211.87,3024.14,3074.48,2899.73,2429.20,2421.22,1804.31],
+  [1841.93,2616.46,2908.42,3149.52,3231.77,1843.52,2550.50,1790.46],
+  [1856.39,3112.01,2368.61,2588.85,3459.94,3708.69,2854.04,1962.29],
+  [960.07,1320.32,983.78,1175.48,1319.48,1021.44,960.00,240.00],
+  [552.13,398.80,742.82,704.04,814.16,916.04,1128.43,1061.82],
+  [893.11,1002.07,833.86,997.76,1001.11,1057.30,856.06,641.05],
+  [24.09,24.76,24.02,24.10,0.61,25.19,24.23,0.02]
 ];
-var STATE_TOTALS=[29158.01,37909.89,41834.96,41757.53,42905.40,46398.31,38255.72,41182.48];
+var STATE_TOTALS=[37909.89,41834.96,41757.53,42905.40,46398.31,38255.72,41182.48,33125.78];
 
 function _iT6(){
   // Chart: Top 15 Importers — dual axis not needed, use grouped bar
@@ -1581,7 +1581,7 @@ function _iT6(){
     data:{
       labels:EX_TOP15_NAMES,
       datasets:[
-        {label:'AUG 2026 (MT)',data:EX_APR26.map(function(v){return Math.round(v/1000);}),backgroundColor:'#93c5fd',borderColor:'#3b82f6',borderWidth:0,borderRadius:3,yAxisID:'y'},
+        {label:'SEP 2026 (MT)',data:EX_APR26.map(function(v){return Math.round(v/1000);}),backgroundColor:'#93c5fd',borderColor:'#3b82f6',borderWidth:0,borderRadius:3,yAxisID:'y'},
         {label:'Y2026 Accum. (MT)',data:EX_ACC26.map(function(v){return Math.round(v/1000);}),backgroundColor:'#fde68a',borderColor:'#f59e0b',borderWidth:0,borderRadius:3,yAxisID:'y'}
       ]
     },
