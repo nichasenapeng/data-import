@@ -7,7 +7,7 @@ from domestic_forecast import (series, seasonal_index, fc_seasonal, fc_naive, ba
 H = 15                      # ต.ค. 2569 → ธ.ค. 2570
 HP = 6                      # ชิ้นส่วน: ต.ค. 2569 → มี.ค. 2570 (ข้อมูลสั้น ไม่ยืดไกล)
 
-out = {"h": H, "hp": HP, "start": "2026-10", "series": {}, "parts": {}}
+out = {"h": H, "hp": HP, "start": None, "series": {}, "parts": {}}
 
 for field, name, unit in [("live", "ไก่เป็น (ไก่ใหญ่)", "บาท/กก."), ("chick", "ลูกไก่", "บาท/ตัว"),
                           ("corn", "ข้าวโพด", "บาท/กก."), ("soymeal", "กากถั่วเหลือง", "บาท/กก."),
@@ -50,6 +50,14 @@ for field, name in [("leg", "น่องติดสะโพก"), ("bb", "เ
         "hi": [round(last * (1 + b), 1) for b in bd],
         "method": "naive", "mape": None,
     }
+
+# start = เดือนถัดจากค่าจริงล่าสุด (fc[0] คือเดือนนี้เสมอ) — อย่าฮาร์ดโค้ด
+_ly = max(v["last_ym"] for v in out["series"].values())
+_y, _m = int(_ly[:4]), int(_ly[5:7]) + 1
+if _m > 12:
+    _y, _m = _y + 1, 1
+out["start"] = "%04d-%02d" % (_y, _m)
+print("เริ่มคาดการณ์ที่", out["start"], "(ค่าจริงล่าสุด", _ly + ")")
 
 io.open("/tmp/dom_fc2.json", "w", encoding="utf-8").write(json.dumps(out, ensure_ascii=False))
 blob = "var DFC=" + json.dumps(out, ensure_ascii=False, separators=(",", ":")) + ";"
