@@ -293,7 +293,7 @@ body{
   <div style="background:rgba(37,99,168,.07);border:1px solid rgba(37,99,168,.18);border-radius:10px;padding:10px 16px;margin-bottom:16px;display:flex;align-items:center;gap:10px;flex-wrap:wrap">
     <span style="font-size:16px">📋</span>
     <div style="font-family:'IBM Plex Sans Thai',sans-serif;font-size:12px;color:var(--navy)">
-      <strong>ที่มาข้อมูล:</strong> ราคา BLK จริงจาก Google Sheet <strong>ม.ค.–พ.ย. 2569</strong> + ราคา offer จริงจากลูกค้า (เม.ย.–ต.ค.) · <strong>ธ.ค. คาดการณ์</strong> (naive + สัญญาณ offer/ต้นทุนอาหารสัตว์) · ประกอบรายงานการประชุม Packer 1–20/2569
+      <strong>ที่มาข้อมูล:</strong> ราคา BLK จริงจาก Google Sheet <strong>ม.ค.–พ.ย. 2569</strong> + ราคา offer จริงจากลูกค้า (พ.ค.–พ.ย.) · <strong>ธ.ค. คาดการณ์</strong> (naive + สัญญาณ offer/ต้นทุนอาหารสัตว์) · ประกอบรายงานการประชุม Packer 1–20/2569
     </div>
   </div>
 
@@ -316,7 +316,7 @@ body{
     <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:8px;margin-bottom:4px">
       <div>
         <div class="card-ttl">ราคา offer BL จริงจากลูกค้า (บราซิล → ญี่ปุ่น)</div>
-        <div class="card-sub">USD/ตัน · ราคาเสนอซื้อจริงรายวันจากลูกค้าญี่ปุ่น · อัปเดตล่าสุด 14 ต.ค. 2569</div>
+        <div class="card-sub">USD/ตัน · ราคาเสนอซื้อจริงรายวันจากลูกค้าญี่ปุ่น · อัปเดตล่าสุด 18 พ.ย. 2569</div>
       </div>
       <div style="display:flex;align-items:center;gap:6px;padding:5px 12px;background:rgba(239,68,68,.08);border:1px solid rgba(239,68,68,.2);border-radius:20px">
         <span style="font-size:11px;color:#b91c1c;font-family:'IBM Plex Sans Thai',sans-serif">📉 ร่วงจากพีค ~43% แล้วทรงตัว</span>
@@ -328,7 +328,7 @@ body{
         <table id="tbl-offer" style="width:100%;border-collapse:collapse;font-family:'IBM Plex Sans Thai',sans-serif;font-size:12px"></table>
       </div>
     </div>
-    <div style="font-size:11px;color:var(--muted);font-family:'IBM Plex Sans Thai',sans-serif;margin-top:8px;line-height:1.5">ราคา offer = ราคาที่ลูกค้าเสนอซื้อ BL (ไก่สด) จริง — สัญญาณนำที่สดที่สุด · ร่วงจาก ~3,500 (กลาง พ.ค.) มาแกว่ง <b>2,000–2,300</b> (ต.ค.) หลังปิดการขาย Q4</div>
+    <div style="font-size:11px;color:var(--muted);font-family:'IBM Plex Sans Thai',sans-serif;margin-top:8px;line-height:1.5">ราคา offer = ราคาที่ลูกค้าเสนอซื้อ BL (ไก่สด) จริง — สัญญาณนำที่สดที่สุด · ร่วงจาก ~3,500 (กลาง พ.ค.) มาแกว่ง <b>2,000–2,400</b> ตั้งแต่ ส.ค. · ล่าสุด 18 พ.ย. ขยับขึ้นเป็น 2,300–2,400</div>
   </div>
 
   <!-- Quarterly Summary Cards -->
@@ -1684,7 +1684,7 @@ function _iT7(){
   // อนุมานจากข้อมูลในชีต: ราคาขึ้นเร็วเกินไปต้นปี (+29% ใน 4 ด.) + ซัพพลายบราซิลฟื้น + เยนอ่อนกดดีมานด์
   // → คาด "สูงแต่ออกข้าง" Q3 พักฐาน, Q4 ฟื้นตามฤดูกาล (ระมัดระวังกว่าค่าพยากรณ์เดิม)
   // ตาราง: แสดงเฉพาะเดือนคาดการณ์ (มิ.ย.–ธ.ค.) · เดือนจริงโชว์ "—"
-  var AI_BLK=[null,null,null,null,null,null,null,null,null,null,null, 3300];   // ถ้า BLK ยังลงตาม offer บราซิล (ล่าสุด 3,300 เมื่อ 15 ต.ค.)
+  var AI_BLK=[null,null,null,null,null,null,null,null,null,null,null, 3300];   // ถ้า BLK ยังลงตาม offer บราซิล (BLK offer ล่าสุด 3,300-3,400 เมื่อ 18 พ.ย.)
   // กราฟ: ผูกจุดเริ่มที่ พ.ค. (ค่าจริงล่าสุด) ให้เส้นต่อเนื่อง
   var AI_BLK_CHART=[null,null,null,null,null,null,null,null,null,null,(JP_BLK[10]!=null?JP_BLK[10]:3400), 3300];
   // Japan BB Fresh (Packer 23 เม.ย. = 1,950–2,100 USD/ตัน) midpoint 2,025
@@ -1753,11 +1753,13 @@ function _iT7(){
     {d:'22/7',p:'2,200-2,300',c:'HANWA',v:2250},
     {d:'23/7',p:'2,100-2,200',c:'K.Supato ปิด Q4',v:2150},
     {d:'14/8',p:'2,000',c:'OKAYA-ASAHI',v:2000},
-    {d:'26/8',p:'2,100',c:'K.You (Umios)',v:2100,n:1},
+    {d:'26/8',p:'2,100',c:'K.You (Umios)',v:2100},
     {d:'2/9',p:'2,000-2,100',c:'HANWA (JP 400 yen)',v:2050},
+    {d:'28/9',p:'2,100-2,200',c:'UMIOS (Wada san)',v:2150},
     {d:'5/10',p:'2,300',c:'IMAZU san',v:2300},
     {d:'7/10',p:'2,300',c:'UMIOS (You san)',v:2300},
-    {d:'14/10',p:'2,000',c:'IFC',v:2000,n:1}
+    {d:'14/10',p:'2,000',c:'IFC (K.Fai)',v:2000},
+    {d:'18/11',p:'2,300-2,400',c:'K.Taguchi',v:2350,n:1}
   ];
   var eo=document.getElementById('c-offer'); if(eo){
     if(_charts['c-offer'])_charts['c-offer'].destroy();
