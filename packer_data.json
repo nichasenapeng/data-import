@@ -1,6 +1,6 @@
 {
  "_source": "รายงานสมาคมฯ ตารางแยกบริษัท (Table 4 / 5.1) โฟลเดอร์ 'ราคาแยก packer'",
- "_generated": "2026-09-28T16:18:18",
+ "_generated": "2026-12-09T15:24:20",
  "_note": "% ทุกตัวคิดจากตารางเดียวกัน · Table 5 ไม่เท่ากับ Table 2 ของแท็บตลาดส่งออกไทย",
  "monthly": {
   "all": {
@@ -130,24 +130,78 @@
       "F&F": 989.0,
       "NON-MEMBERS": 55219.0
      }
+    },
+    "8": {
+     "total": 103453.0,
+     "by": {
+      "CP": 8489.0,
+      "Betagro": 5982.0,
+      "CPP": 2193.0,
+      "GFPT": 2344.0,
+      "GFN": 647.0,
+      "TYSON": 4282.0,
+      "LT": 3038.0,
+      "PN": 3936.0,
+      "SUN": 2787.0,
+      "CMT": 10643.0,
+      "TFG": 2392.0,
+      "F&F": 626.0,
+      "NON-MEMBERS": 56094.0
+     }
+    },
+    "9": {
+     "total": 107237.0,
+     "by": {
+      "CP": 9230.0,
+      "Betagro": 6892.0,
+      "CPP": 2283.0,
+      "GFPT": 2881.0,
+      "GFN": 264.0,
+      "TYSON": 3697.0,
+      "LT": 2884.0,
+      "PN": 4289.0,
+      "SUN": 3929.0,
+      "CMT": 11198.0,
+      "TFG": 2203.0,
+      "F&F": 489.0,
+      "NON-MEMBERS": 56998.0
+     }
+    },
+    "10": {
+     "total": 104937.0,
+     "by": {
+      "CP": 8227.0,
+      "Betagro": 6155.0,
+      "CPP": 2218.0,
+      "GFPT": 2632.0,
+      "GFN": 432.0,
+      "TYSON": 4299.0,
+      "LT": 3226.0,
+      "PN": 3959.0,
+      "SUN": 2555.0,
+      "CMT": 12336.0,
+      "TFG": 2455.0,
+      "F&F": 690.0,
+      "NON-MEMBERS": 55753.0
+     }
     }
    },
    "ytd": {
-    "total": 698894.0,
+    "total": 1014521.0,
     "by": {
-     "CP": 60141.0,
-     "Betagro": 37386.0,
-     "CPP": 14477.0,
-     "GFPT": 18174.0,
-     "GFN": 2925.0,
-     "TYSON": 28384.0,
-     "LT": 20316.0,
-     "PN": 32910.0,
-     "SUN": 14042.0,
-     "CMT": 75740.0,
-     "TFG": 15485.0,
-     "F&F": 5870.0,
-     "NON-MEMBERS": 373044.0
+     "CP": 86087.0,
+     "Betagro": 56415.0,
+     "CPP": 21171.0,
+     "GFPT": 26031.0,
+     "GFN": 4268.0,
+     "TYSON": 40662.0,
+     "LT": 29464.0,
+     "PN": 45094.0,
+     "SUN": 23313.0,
+     "CMT": 109917.0,
+     "TFG": 22535.0,
+     "F&F": 7675.0,
+     "NON-MEMBERS": 541889.0
     }
    }
   },
@@ -278,24 +332,78 @@
       "F&F": 989.0,
       "NON-MEMBERS": 21817.0
      }
+    },
+    "8": {
+     "total": 43737.0,
+     "by": {
+      "CP": 2036.0,
+      "Betagro": 2900.0,
+      "CPP": 2193.0,
+      "GFPT": 854.0,
+      "GFN": 647.0,
+      "TYSON": 1123.0,
+      "LT": 1898.0,
+      "PN": 2988.0,
+      "SUN": 2744.0,
+      "CMT": 140.0,
+      "TFG": 2392.0,
+      "F&F": 626.0,
+      "NON-MEMBERS": 23196.0
+     }
+    },
+    "9": {
+     "total": 45286.0,
+     "by": {
+      "CP": 1820.0,
+      "Betagro": 3594.0,
+      "CPP": 2283.0,
+      "GFPT": 1088.0,
+      "GFN": 264.0,
+      "TYSON": 536.0,
+      "LT": 1812.0,
+      "PN": 3251.0,
+      "SUN": 3905.0,
+      "CMT": 92.0,
+      "TFG": 2203.0,
+      "F&F": 489.0,
+      "NON-MEMBERS": 23949.0
+     }
+    },
+    "10": {
+     "total": 41632.0,
+     "by": {
+      "CP": 2173.0,
+      "Betagro": 2913.0,
+      "CPP": 2218.0,
+      "GFPT": 966.0,
+      "GFN": 432.0,
+      "TYSON": 586.0,
+      "LT": 1862.0,
+      "PN": 2837.0,
+      "SUN": 2489.0,
+      "CMT": 139.0,
+      "TFG": 2455.0,
+      "F&F": 690.0,
+      "NON-MEMBERS": 21872.0
+     }
     }
    },
    "ytd": {
-    "total": 289927.0,
+    "total": 420582.0,
     "by": {
-     "CP": 11046.0,
-     "Betagro": 17595.0,
-     "CPP": 14477.0,
-     "GFPT": 6890.0,
-     "GFN": 2925.0,
-     "TYSON": 5278.0,
-     "LT": 11210.0,
-     "PN": 26378.0,
-     "SUN": 13751.0,
-     "CMT": 3252.0,
-     "TFG": 15485.0,
-     "F&F": 5870.0,
-     "NON-MEMBERS": 155770.0
+     "CP": 17075.0,
+     "Betagro": 27002.0,
+     "CPP": 21171.0,
+     "GFPT": 9798.0,
+     "GFN": 4268.0,
+     "TYSON": 7523.0,
+     "LT": 16782.0,
+     "PN": 35454.0,
+     "SUN": 22889.0,
+     "CMT": 3623.0,
+     "TFG": 22535.0,
+     "F&F": 7675.0,
+     "NON-MEMBERS": 224787.0
     }
    }
   },
@@ -398,20 +506,62 @@
       "CMT": 10458.0,
       "NON-MEMBERS": 33402.0
      }
+    },
+    "8": {
+     "total": 59716.0,
+     "by": {
+      "CP": 6453.0,
+      "Betagro": 3082.0,
+      "GFPT": 1490.0,
+      "TYSON": 3159.0,
+      "LT": 1140.0,
+      "PN": 948.0,
+      "SUN": 43.0,
+      "CMT": 10503.0,
+      "NON-MEMBERS": 32898.0
+     }
+    },
+    "9": {
+     "total": 61951.0,
+     "by": {
+      "CP": 7410.0,
+      "Betagro": 3298.0,
+      "GFPT": 1793.0,
+      "TYSON": 3161.0,
+      "LT": 1072.0,
+      "PN": 1038.0,
+      "SUN": 24.0,
+      "CMT": 11106.0,
+      "NON-MEMBERS": 33049.0
+     }
+    },
+    "10": {
+     "total": 63305.0,
+     "by": {
+      "CP": 6054.0,
+      "Betagro": 3242.0,
+      "GFPT": 1666.0,
+      "TYSON": 3713.0,
+      "LT": 1364.0,
+      "PN": 1122.0,
+      "SUN": 66.0,
+      "CMT": 12197.0,
+      "NON-MEMBERS": 33881.0
+     }
     }
    },
    "ytd": {
-    "total": 408967.0,
+    "total": 593939.0,
     "by": {
-     "CP": 49095.0,
-     "Betagro": 19791.0,
-     "GFPT": 11284.0,
-     "TYSON": 23106.0,
-     "LT": 9106.0,
-     "PN": 6532.0,
-     "SUN": 291.0,
-     "CMT": 72488.0,
-     "NON-MEMBERS": 217274.0
+     "CP": 69012.0,
+     "Betagro": 29413.0,
+     "GFPT": 16233.0,
+     "TYSON": 33139.0,
+     "LT": 12682.0,
+     "PN": 9640.0,
+     "SUN": 424.0,
+     "CMT": 106294.0,
+     "NON-MEMBERS": 317102.0
     }
    }
   }
@@ -1469,6 +1619,363 @@
     }
    }
   },
+  "6": {
+   "ASIA": {
+    "total": 66315.0,
+    "sun": 2150.0,
+    "by": {
+     "CP": 4365,
+     "Betagro": 3576,
+     "CPP": 1856,
+     "GFPT": 1463,
+     "GFN": 504,
+     "TYSON": 1905,
+     "LT": 1588,
+     "PN": 2689,
+     "SUN": 2150,
+     "CMT": 9551,
+     "TFG": 1358,
+     "F&F": 707,
+     "NON-MEMBERS": 34603
+    }
+   },
+   "JAPAN": {
+    "total": 45491.0,
+    "sun": 1733.0,
+    "by": {
+     "CP": 3352,
+     "Betagro": 1880,
+     "CPP": 786,
+     "GFPT": 828,
+     "GFN": 504,
+     "TYSON": 361,
+     "LT": 1171,
+     "PN": 519,
+     "SUN": 1733,
+     "CMT": 8683,
+     "TFG": 1020,
+     "F&F": 287,
+     "NON-MEMBERS": 24367
+    }
+   },
+   "SINGAPORE": {
+    "total": 2472.0,
+    "sun": 0,
+    "by": {
+     "CP": 456,
+     "Betagro": 132,
+     "CPP": 24,
+     "GFPT": 150,
+     "TYSON": 283,
+     "PN": 153,
+     "CMT": 84,
+     "NON-MEMBERS": 1190
+    }
+   },
+   "MALAYSIA KL": {
+    "total": 5347.0,
+    "sun": 189.0,
+    "by": {
+     "CP": 147,
+     "Betagro": 24,
+     "CPP": 580,
+     "GFPT": 225,
+     "TYSON": 823,
+     "LT": 262,
+     "PN": 975,
+     "SUN": 189,
+     "TFG": 72,
+     "F&F": 25,
+     "NON-MEMBERS": 2025
+    }
+   },
+   "HONG KONG": {
+    "total": 1454.0,
+    "sun": 40.0,
+    "by": {
+     "CP": 109,
+     "Betagro": 215,
+     "CPP": 36,
+     "TYSON": 68,
+     "SUN": 40,
+     "CMT": 351,
+     "NON-MEMBERS": 635
+    }
+   },
+   "S.KOREA": {
+    "total": 3859.0,
+    "sun": 140.0,
+    "by": {
+     "CP": 112,
+     "Betagro": 287,
+     "CPP": 257,
+     "GFPT": 92,
+     "LT": 131,
+     "PN": 17,
+     "SUN": 140,
+     "CMT": 194,
+     "TFG": 266,
+     "NON-MEMBERS": 2363
+    }
+   },
+   "BRUNEI": {
+    "total": 62.0,
+    "sun": 0,
+    "by": {
+     "NON-MEMBERS": 62
+    }
+   },
+   "CAMBODIA": {
+    "total": 29.0,
+    "sun": 0,
+    "by": {
+     "Betagro": 23,
+     "NON-MEMBERS": 6
+    }
+   },
+   "PHILIPPINES": {
+    "total": 1654.0,
+    "sun": 0,
+    "by": {
+     "Betagro": 28,
+     "TYSON": 370,
+     "PN": 75,
+     "CMT": 239,
+     "NON-MEMBERS": 942
+    }
+   },
+   "CHINA": {
+    "total": 3842.0,
+    "sun": 48.0,
+    "by": {
+     "CP": 189,
+     "Betagro": 987,
+     "PN": 650,
+     "SUN": 48,
+     "NON-MEMBERS": 1968
+    }
+   },
+   "OTHERS": {
+    "total": 20.0,
+    "sun": 0,
+    "by": {
+     "TYSON": 20
+    }
+   },
+   "EUROPE": {
+    "total": 30536.0,
+    "sun": 102.0,
+    "by": {
+     "CP": 4053,
+     "Betagro": 1810,
+     "CPP": 147,
+     "GFPT": 1086,
+     "TYSON": 1843,
+     "LT": 1289,
+     "PN": 1014,
+     "SUN": 102,
+     "CMT": 2174,
+     "TFG": 598,
+     "NON-MEMBERS": 16420
+    }
+   },
+   "THE EUROPEAN UNION": {
+    "total": 13332.0,
+    "sun": 76.0,
+    "by": {
+     "CP": 1287,
+     "Betagro": 550,
+     "CPP": 98,
+     "GFPT": 185,
+     "TYSON": 736,
+     "LT": 805,
+     "PN": 393,
+     "SUN": 76,
+     "CMT": 638,
+     "TFG": 502,
+     "NON-MEMBERS": 8062
+    }
+   },
+   "BELGIUM": {
+    "total": 148.0,
+    "sun": 0,
+    "by": {
+     "CP": 63,
+     "NON-MEMBERS": 85
+    }
+   },
+   "GERMANY": {
+    "total": 1372.0,
+    "sun": 0,
+    "by": {
+     "CP": 148,
+     "Betagro": 88,
+     "CPP": 25,
+     "LT": 42,
+     "TFG": 24,
+     "NON-MEMBERS": 1045
+    }
+   },
+   "NETHERLANDS": {
+    "total": 8424.0,
+    "sun": 76.0,
+    "by": {
+     "CP": 67,
+     "Betagro": 399,
+     "CPP": 73,
+     "GFPT": 18,
+     "TYSON": 697,
+     "LT": 741,
+     "PN": 53,
+     "SUN": 76,
+     "CMT": 580,
+     "TFG": 478,
+     "NON-MEMBERS": 5242
+    }
+   },
+   "FRANCE": {
+    "total": 517.0,
+    "sun": 0,
+    "by": {
+     "Betagro": 20,
+     "PN": 69,
+     "NON-MEMBERS": 428
+    }
+   },
+   "DENMARK": {
+    "total": 814.0,
+    "sun": 0,
+    "by": {
+     "CP": 11,
+     "NON-MEMBERS": 803
+    }
+   },
+   "IRELAND": {
+    "total": 1873.0,
+    "sun": 0,
+    "by": {
+     "CP": 936,
+     "Betagro": 43,
+     "GFPT": 167,
+     "TYSON": 39,
+     "LT": 22,
+     "PN": 271,
+     "NON-MEMBERS": 395
+    }
+   },
+   "OTHER EUROPE": {
+    "total": 17204.0,
+    "sun": 26.0,
+    "by": {
+     "CP": 2766,
+     "Betagro": 1260,
+     "CPP": 49,
+     "GFPT": 901,
+     "TYSON": 1107,
+     "LT": 484,
+     "PN": 621,
+     "SUN": 26,
+     "CMT": 1536,
+     "TFG": 96,
+     "NON-MEMBERS": 8358
+    }
+   },
+   "UNITED KINGDOM": {
+    "total": 16304.0,
+    "sun": 0,
+    "by": {
+     "CP": 2766,
+     "Betagro": 1247,
+     "CPP": 24,
+     "GFPT": 901,
+     "TYSON": 1107,
+     "LT": 484,
+     "PN": 621,
+     "CMT": 1536,
+     "TFG": 72,
+     "NON-MEMBERS": 7546
+    }
+   },
+   "SWITZERLAND": {
+    "total": 84.0,
+    "sun": 0,
+    "by": {
+     "NON-MEMBERS": 84
+    }
+   },
+   "MACEDONIA": {
+    "total": 803.0,
+    "sun": 26.0,
+    "by": {
+     "CPP": 25,
+     "SUN": 26,
+     "TFG": 24,
+     "NON-MEMBERS": 728
+    }
+   },
+   "MIDDLE EAST": {
+    "total": 1114.0,
+    "sun": 491.0,
+    "by": {
+     "SUN": 491,
+     "NON-MEMBERS": 623
+    }
+   },
+   "UAE": {
+    "total": 1071.0,
+    "sun": 491.0,
+    "by": {
+     "SUN": 491,
+     "NON-MEMBERS": 580
+    }
+   },
+   "QATAR": {
+    "total": 43.0,
+    "sun": 0,
+    "by": {
+     "NON-MEMBERS": 43
+    }
+   },
+   "AFRICA": {
+    "total": 182.0,
+    "sun": 0,
+    "by": {
+     "Betagro": 2,
+     "GFPT": 17,
+     "NON-MEMBERS": 163
+    }
+   },
+   "CANADA": {
+    "total": 1373.0,
+    "sun": 0,
+    "by": {
+     "CP": 22,
+     "Betagro": 218,
+     "TYSON": 18,
+     "CMT": 843,
+     "NON-MEMBERS": 272
+    }
+   },
+   "TOTAL": {
+    "total": 99540.0,
+    "sun": 2743.0,
+    "by": {
+     "CP": 8440,
+     "Betagro": 5606,
+     "CPP": 2003,
+     "GFPT": 2566,
+     "GFN": 504,
+     "TYSON": 3786,
+     "LT": 2877,
+     "PN": 3703,
+     "SUN": 2743,
+     "CMT": 12568,
+     "TFG": 1956,
+     "F&F": 707,
+     "NON-MEMBERS": 52081
+    }
+   }
+  },
   "7": {
    "ASIA": {
     "total": 66364.0,
@@ -1822,6 +2329,672 @@
      "TFG": 2311,
      "F&F": 956,
      "NON-MEMBERS": 55252
+    }
+   }
+  },
+  "9": {
+   "ASIA": {
+    "total": 67027.0,
+    "sun": 3073.0,
+    "by": {
+     "CP": 4742,
+     "Betagro": 4528,
+     "CPP": 2014,
+     "GFPT": 1900,
+     "GFN": 264,
+     "TYSON": 1768,
+     "LT": 1792,
+     "PN": 3360,
+     "SUN": 3073,
+     "CMT": 8107,
+     "TFG": 1464,
+     "F&F": 477,
+     "NON-MEMBERS": 33538
+    }
+   },
+   "JAPAN": {
+    "total": 44231.0,
+    "sun": 1631.0,
+    "by": {
+     "CP": 3545,
+     "Betagro": 2593,
+     "CPP": 1158,
+     "GFPT": 1069,
+     "GFN": 264,
+     "TYSON": 336,
+     "LT": 1318,
+     "PN": 451,
+     "SUN": 1631,
+     "CMT": 7064,
+     "TFG": 1177,
+     "F&F": 207,
+     "NON-MEMBERS": 23418
+    }
+   },
+   "SINGAPORE": {
+    "total": 3164.0,
+    "sun": 0,
+    "by": {
+     "CP": 459,
+     "Betagro": 181,
+     "GFPT": 300,
+     "TYSON": 562,
+     "PN": 109,
+     "CMT": 71,
+     "NON-MEMBERS": 1482
+    }
+   },
+   "MALAYSIA KL": {
+    "total": 5403.0,
+    "sun": 999.0,
+    "by": {
+     "CP": 178,
+     "CPP": 500,
+     "GFPT": 250,
+     "TYSON": 403,
+     "LT": 80,
+     "PN": 1500,
+     "SUN": 999,
+     "CMT": 23,
+     "TFG": 48,
+     "F&F": 25,
+     "NON-MEMBERS": 1397
+    }
+   },
+   "MALAYSIA SABAH": {
+    "total": 1831.0,
+    "sun": 0,
+    "by": {
+     "CPP": 149,
+     "GFPT": 192,
+     "LT": 24,
+     "F&F": 222,
+     "NON-MEMBERS": 1244
+    }
+   },
+   "HONG KONG": {
+    "total": 1607.0,
+    "sun": 0,
+    "by": {
+     "CP": 84,
+     "Betagro": 271,
+     "CPP": 44,
+     "GFPT": 20,
+     "TYSON": 75,
+     "LT": 24,
+     "CMT": 425,
+     "NON-MEMBERS": 664
+    }
+   },
+   "S.KOREA": {
+    "total": 3910.0,
+    "sun": 443.0,
+    "by": {
+     "CP": 145,
+     "Betagro": 95,
+     "CPP": 163,
+     "GFPT": 69,
+     "TYSON": 44,
+     "LT": 346,
+     "SUN": 443,
+     "CMT": 178,
+     "TFG": 239,
+     "F&F": 23,
+     "NON-MEMBERS": 2165
+    }
+   },
+   "CAMBODIA": {
+    "total": 40.0,
+    "sun": 0,
+    "by": {
+     "Betagro": 32,
+     "NON-MEMBERS": 8
+    }
+   },
+   "PHILIPPINES": {
+    "total": 1879.0,
+    "sun": 0,
+    "by": {
+     "Betagro": 56,
+     "TYSON": 348,
+     "PN": 225,
+     "CMT": 346,
+     "NON-MEMBERS": 904
+    }
+   },
+   "CHINA": {
+    "total": 4949.0,
+    "sun": 0,
+    "by": {
+     "CP": 331,
+     "Betagro": 1287,
+     "PN": 1075,
+     "NON-MEMBERS": 2256
+    }
+   },
+   "EUROPE": {
+    "total": 37116.0,
+    "sun": 556.0,
+    "by": {
+     "CP": 4433,
+     "Betagro": 2216,
+     "CPP": 269,
+     "GFPT": 963,
+     "TYSON": 1911,
+     "LT": 1092,
+     "PN": 929,
+     "SUN": 556,
+     "CMT": 2336,
+     "TFG": 713,
+     "NON-MEMBERS": 21698
+    }
+   },
+   "THE EUROPEAN UNION": {
+    "total": 18688.0,
+    "sun": 504.0,
+    "by": {
+     "CP": 1124,
+     "Betagro": 558,
+     "CPP": 219,
+     "GFPT": 430,
+     "TYSON": 894,
+     "LT": 679,
+     "PN": 152,
+     "SUN": 504,
+     "CMT": 570,
+     "TFG": 569,
+     "NON-MEMBERS": 12989
+    }
+   },
+   "BELGIUM": {
+    "total": 154.0,
+    "sun": 0,
+    "by": {
+     "CP": 44,
+     "Betagro": 1,
+     "NON-MEMBERS": 109
+    }
+   },
+   "GERMANY": {
+    "total": 1702.0,
+    "sun": 0,
+    "by": {
+     "CP": 99,
+     "Betagro": 192,
+     "LT": 43,
+     "TFG": 24,
+     "NON-MEMBERS": 1344
+    }
+   },
+   "FRANCE": {
+    "total": 763.0,
+    "sun": 0,
+    "by": {
+     "Betagro": 24,
+     "PN": 34,
+     "NON-MEMBERS": 705
+    }
+   },
+   "DENMARK": {
+    "total": 726.0,
+    "sun": 0,
+    "by": {
+     "NON-MEMBERS": 726
+    }
+   },
+   "IRELAND": {
+    "total": 2068.0,
+    "sun": 0,
+    "by": {
+     "CP": 814,
+     "GFPT": 379,
+     "TYSON": 44,
+     "LT": 44,
+     "PN": 118,
+     "CMT": 95,
+     "NON-MEMBERS": 574
+    }
+   },
+   "OTHER EUROPE": {
+    "total": 18428.0,
+    "sun": 52.0,
+    "by": {
+     "CP": 3309,
+     "Betagro": 1658,
+     "CPP": 50,
+     "GFPT": 533,
+     "TYSON": 1017,
+     "LT": 413,
+     "PN": 777,
+     "SUN": 52,
+     "CMT": 1766,
+     "TFG": 144,
+     "NON-MEMBERS": 8709
+    }
+   },
+   "UNITED KINGDOM": {
+    "total": 17680.0,
+    "sun": 0,
+    "by": {
+     "CP": 3309,
+     "Betagro": 1658,
+     "GFPT": 533,
+     "TYSON": 1000,
+     "LT": 413,
+     "PN": 777,
+     "CMT": 1766,
+     "TFG": 120,
+     "NON-MEMBERS": 8104
+    }
+   },
+   "SWITZERLAND": {
+    "total": 61.0,
+    "sun": 0,
+    "by": {
+     "NON-MEMBERS": 61
+    }
+   },
+   "MACEDONIA": {
+    "total": 492.0,
+    "sun": 52.0,
+    "by": {
+     "CPP": 25,
+     "SUN": 52,
+     "TFG": 24,
+     "NON-MEMBERS": 391
+    }
+   },
+   "KOSOVO": {
+    "total": 77.0,
+    "sun": 0,
+    "by": {
+     "CPP": 25,
+     "NON-MEMBERS": 52
+    }
+   },
+   "MIDDLE EAST": {
+    "total": 1709.0,
+    "sun": 300.0,
+    "by": {
+     "CP": 23,
+     "Betagro": 7,
+     "SUN": 300,
+     "TFG": 26,
+     "NON-MEMBERS": 1353
+    }
+   },
+   "UAE": {
+    "total": 1663.0,
+    "sun": 300.0,
+    "by": {
+     "CP": 23,
+     "Betagro": 7,
+     "SUN": 300,
+     "TFG": 26,
+     "NON-MEMBERS": 1307
+    }
+   },
+   "QATAR": {
+    "total": 39.0,
+    "sun": 0,
+    "by": {
+     "NON-MEMBERS": 39
+    }
+   },
+   "AFRICA": {
+    "total": 66.0,
+    "sun": 0,
+    "by": {
+     "Betagro": 2,
+     "GFPT": 18,
+     "NON-MEMBERS": 46
+    }
+   },
+   "CANADA": {
+    "total": 1319.0,
+    "sun": 0,
+    "by": {
+     "CP": 32,
+     "Betagro": 139,
+     "TYSON": 18,
+     "CMT": 755,
+     "NON-MEMBERS": 375
+    }
+   },
+   "TOTAL": {
+    "total": 107237.0,
+    "sun": 3929.0,
+    "by": {
+     "CP": 9230,
+     "Betagro": 6892,
+     "CPP": 2283,
+     "GFPT": 2881,
+     "GFN": 264,
+     "TYSON": 3697,
+     "LT": 2884,
+     "PN": 4289,
+     "SUN": 3929,
+     "CMT": 11198,
+     "TFG": 2203,
+     "F&F": 477,
+     "NON-MEMBERS": 57010
+    }
+   }
+  },
+  "10": {
+   "ASIA": {
+    "total": 68062.0,
+    "sun": 2304.0,
+    "by": {
+     "CP": 5075,
+     "Betagro": 3692,
+     "CPP": 2096,
+     "GFPT": 1681,
+     "GFN": 432,
+     "TYSON": 1972,
+     "LT": 1971,
+     "PN": 2984,
+     "SUN": 2304,
+     "CMT": 9037,
+     "TFG": 1343,
+     "F&F": 678,
+     "NON-MEMBERS": 34797
+    }
+   },
+   "JAPAN": {
+    "total": 43252.0,
+    "sun": 1262.0,
+    "by": {
+     "CP": 3582,
+     "Betagro": 1913,
+     "CPP": 1119,
+     "GFPT": 1068,
+     "GFN": 384,
+     "TYSON": 179,
+     "LT": 1529,
+     "PN": 237,
+     "SUN": 1262,
+     "CMT": 7231,
+     "TFG": 1097,
+     "F&F": 335,
+     "NON-MEMBERS": 23316
+    }
+   },
+   "SINGAPORE": {
+    "total": 2957.0,
+    "sun": 0,
+    "by": {
+     "CP": 336,
+     "Betagro": 179,
+     "GFPT": 201,
+     "TYSON": 593,
+     "PN": 130,
+     "CMT": 130,
+     "NON-MEMBERS": 1388
+    }
+   },
+   "MALAYSIA KL": {
+    "total": 5201.0,
+    "sun": 756.0,
+    "by": {
+     "CP": 182,
+     "Betagro": 10,
+     "CPP": 425,
+     "GFPT": 225,
+     "TYSON": 453,
+     "LT": 40,
+     "PN": 1500,
+     "SUN": 756,
+     "CMT": 23,
+     "TFG": 48,
+     "NON-MEMBERS": 1539
+    }
+   },
+   "MALAYSIA SABAH": {
+    "total": 2578.0,
+    "sun": 0,
+    "by": {
+     "CPP": 348,
+     "GFPT": 72,
+     "LT": 92,
+     "F&F": 297,
+     "NON-MEMBERS": 1769
+    }
+   },
+   "HONG KONG": {
+    "total": 1637.0,
+    "sun": 30.0,
+    "by": {
+     "CP": 92,
+     "Betagro": 231,
+     "CPP": 17,
+     "TYSON": 50,
+     "LT": 24,
+     "SUN": 30,
+     "CMT": 552,
+     "NON-MEMBERS": 641
+    }
+   },
+   "S.KOREA": {
+    "total": 4128.0,
+    "sun": 256.0,
+    "by": {
+     "CP": 71,
+     "Betagro": 189,
+     "CPP": 187,
+     "GFPT": 115,
+     "GFN": 48,
+     "TYSON": 64,
+     "LT": 286,
+     "PN": 17,
+     "SUN": 256,
+     "CMT": 210,
+     "TFG": 198,
+     "F&F": 46,
+     "NON-MEMBERS": 2441
+    }
+   },
+   "PHILIPPINES": {
+    "total": 2707.0,
+    "sun": 0,
+    "by": {
+     "CP": 32,
+     "Betagro": 59,
+     "TYSON": 633,
+     "PN": 125,
+     "CMT": 891,
+     "NON-MEMBERS": 967
+    }
+   },
+   "CHINA": {
+    "total": 5602.0,
+    "sun": 0,
+    "by": {
+     "CP": 780,
+     "Betagro": 1111,
+     "PN": 975,
+     "NON-MEMBERS": 2736
+    }
+   },
+   "EUROPE": {
+    "total": 34838.0,
+    "sun": 224.0,
+    "by": {
+     "CP": 3069,
+     "Betagro": 2266,
+     "CPP": 122,
+     "GFPT": 916,
+     "TYSON": 2309,
+     "LT": 1255,
+     "PN": 975,
+     "SUN": 224,
+     "CMT": 2476,
+     "TFG": 1112,
+     "NON-MEMBERS": 20114
+    }
+   },
+   "THE EUROPEAN UNION": {
+    "total": 16702.0,
+    "sun": 120.0,
+    "by": {
+     "CP": 907,
+     "Betagro": 637,
+     "CPP": 97,
+     "GFPT": 198,
+     "TYSON": 1011,
+     "LT": 573,
+     "PN": 202,
+     "SUN": 120,
+     "CMT": 749,
+     "TFG": 821,
+     "NON-MEMBERS": 11387
+    }
+   },
+   "BELGIUM": {
+    "total": 114.0,
+    "sun": 0,
+    "by": {
+     "CP": 34,
+     "NON-MEMBERS": 80
+    }
+   },
+   "GERMANY": {
+    "total": 1638.0,
+    "sun": 0,
+    "by": {
+     "CP": 160,
+     "Betagro": 110,
+     "CPP": 25,
+     "LT": 21,
+     "NON-MEMBERS": 1322
+    }
+   },
+   "FRANCE": {
+    "total": 766.0,
+    "sun": 0,
+    "by": {
+     "Betagro": 10,
+     "NON-MEMBERS": 756
+    }
+   },
+   "DENMARK": {
+    "total": 614.0,
+    "sun": 0,
+    "by": {
+     "NON-MEMBERS": 614
+    }
+   },
+   "IRELAND": {
+    "total": 1665.0,
+    "sun": 0,
+    "by": {
+     "CP": 577,
+     "Betagro": 55,
+     "GFPT": 163,
+     "TYSON": 110,
+     "LT": 22,
+     "PN": 166,
+     "CMT": 46,
+     "NON-MEMBERS": 526
+    }
+   },
+   "OTHER EUROPE": {
+    "total": 18136.0,
+    "sun": 104.0,
+    "by": {
+     "CP": 2162,
+     "Betagro": 1629,
+     "CPP": 25,
+     "GFPT": 718,
+     "TYSON": 1298,
+     "LT": 682,
+     "PN": 773,
+     "SUN": 104,
+     "CMT": 1727,
+     "TFG": 291,
+     "NON-MEMBERS": 8727
+    }
+   },
+   "UNITED KINGDOM": {
+    "total": 17364.0,
+    "sun": 0,
+    "by": {
+     "CP": 2162,
+     "Betagro": 1617,
+     "GFPT": 718,
+     "TYSON": 1270,
+     "LT": 682,
+     "PN": 773,
+     "CMT": 1727,
+     "TFG": 168,
+     "NON-MEMBERS": 8247
+    }
+   },
+   "MACEDONIA": {
+    "total": 644.0,
+    "sun": 104.0,
+    "by": {
+     "CPP": 25,
+     "SUN": 104,
+     "TFG": 123,
+     "NON-MEMBERS": 392
+    }
+   },
+   "MIDDLE EAST": {
+    "total": 213.0,
+    "sun": 27.0,
+    "by": {
+     "CP": 23,
+     "SUN": 27,
+     "NON-MEMBERS": 163
+    }
+   },
+   "UAE": {
+    "total": 213.0,
+    "sun": 27.0,
+    "by": {
+     "CP": 23,
+     "SUN": 27,
+     "NON-MEMBERS": 163
+    }
+   },
+   "AFRICA": {
+    "total": 349.0,
+    "sun": 0,
+    "by": {
+     "Betagro": 11,
+     "GFPT": 35,
+     "NON-MEMBERS": 303
+    }
+   },
+   "CANADA": {
+    "total": 1475.0,
+    "sun": 0,
+    "by": {
+     "CP": 60,
+     "Betagro": 186,
+     "TYSON": 18,
+     "CMT": 823,
+     "NON-MEMBERS": 388
+    }
+   },
+   "TOTAL": {
+    "total": 104937.0,
+    "sun": 2555.0,
+    "by": {
+     "CP": 8227,
+     "Betagro": 6155,
+     "CPP": 2218,
+     "GFPT": 2632,
+     "GFN": 432,
+     "TYSON": 4299,
+     "LT": 3226,
+     "PN": 3959,
+     "SUN": 2555,
+     "CMT": 12336,
+     "TFG": 2455,
+     "F&F": 678,
+     "NON-MEMBERS": 55765
     }
    }
   }

@@ -29,9 +29,17 @@ MONTH_ROWS = ["January", "February", "March", "April", "May", "June",
               "July", "August", "September", "October", "November", "December"]
 
 
+def file_ym(path):
+    """คืน (ปี ค.ศ. 2 หลัก, เดือน) จากชื่อไฟล์ เช่น 'DATA EXPORT Oct26SUN.pdf' -> (26, 10)"""
+    m = re.search(r"([A-Z][a-z]{2})(\d{2})", os.path.basename(path))
+    return (int(m.group(2)), MON3.get(m.group(1), 0)) if m else (0, 0)
+
+
 def file_month(path):
-    m = re.search(r"([A-Z][a-z]{2})(\d{2})SUN", os.path.basename(path))
-    return MON3.get(m.group(1), 0) if m else 0
+    return file_ym(path)[1]
+
+
+YEAR = 26          # ปีที่แท็บ "แยก packer" แสดง (2569) — ไฟล์ปีอื่นถูกข้าม
 
 
 def find_page(pdf, key):
@@ -57,7 +65,11 @@ def rows_by_label(parsed):
 
 
 def main():
-    files = sorted(glob.glob(os.path.join(PDF_DIR, "DATA EXPORT *SUN.pdf")), key=file_month)
+    allf = sorted(glob.glob(os.path.join(PDF_DIR, "DATA EXPORT *SUN.pdf")), key=file_ym)
+    files = [f for f in allf if file_ym(f)[0] == YEAR]
+    skipped = [os.path.basename(f) for f in allf if f not in files]
+    if skipped:
+        print("  ข้ามไฟล์ปีอื่น:", ", ".join(skipped))
     if not files:
         print("  [warn] ไม่พบไฟล์ในโฟลเดอร์ 'ราคาแยก packer'")
         return
