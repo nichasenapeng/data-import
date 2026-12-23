@@ -387,16 +387,16 @@ body{
   <!-- ฉากทัศน์: ถ้าสต๊อกญี่ปุ่นยังไม่ลด -->
   <div class="card" style="border-top:3px solid #dc2626">
     <div class="card-ttl">🎯 ถ้าสต๊อกญี่ปุ่นยังไม่ลด ราคาจะลงถึงไหน</div>
-    <div class="card-sub">แผนที่ฉากทัศน์จากความสัมพันธ์ "ราคาเรา ↔ FOB บราซิล" <span id="sc-meta"></span></div>
+    <div class="card-sub">แผนที่ฉากทัศน์จากความสัมพันธ์ "ราคาเรา ↔ FOB สะโพกไร้กระดูกบราซิล" (HS 0207.14.23) <span id="sc-meta"></span></div>
     <div class="g2" style="align-items:start">
       <div>
         <div class="leg">
           <div class="leg-i"><div class="leg-d" style="background:#2563a8"></div>ราคา BLK ที่เราขายจริง</div>
-          <div class="leg-i"><div class="leg-d" style="background:#dc2626"></div>FOB บราซิล→ญี่ปุ่น (USD/ตัน)</div>
+          <div class="leg-i"><div class="leg-d" style="background:#dc2626"></div>FOB สะโพกไร้กระดูก บราซิล→ญี่ปุ่น (USD/ตัน)</div>
         </div>
         <div style="height:250px"><canvas id="c-scen"></canvas></div>
         <div style="font-size:10.5px;color:var(--muted);font-family:'IBM Plex Sans Thai',sans-serif;margin-top:6px;line-height:1.5">
-          เส้นสองเส้นเดินซ้อนกันเกือบตลอด 3 ปี — <b>บราซิลคือตัวตั้งราคา เราคือตัวตาม</b> (แสดง FOB เป็น USD/ตัน เพื่อให้อยู่สเกลเดียวกัน)
+          เส้นสองเส้นเดินซ้อนกันเกือบตลอด — <b>บราซิลคือตัวตั้งราคา เราคือตัวตาม</b> · เส้นแดงคือราคาที่บราซิลขาย<b>สะโพกไร้กระดูกชิ้นเดียวกับที่เราขาย</b>เข้าญี่ปุ่นได้จริง (มูลค่า ÷ น้ำหนัก จากศุลกากรบราซิล) แสดงเป็น USD/ตัน ให้อยู่สเกลเดียวกัน
         </div>
       </div>
       <div>
@@ -412,8 +412,9 @@ body{
       <b>จะค้างนานแค่ไหน:</b> ย้อนถึงปี 1990 มีช่วงสต๊อก ≥170,000 ตัน ทั้งหมด 8 ครั้ง ใช้เวลา <b>2–13 เดือน (กลาง ๆ ~7 เดือน)</b> กว่าจะกลับต่ำกว่า 160k · รอบนี้เริ่ม ส.ค. 2569
     </div>
     <div style="margin-top:10px;background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:11px 15px;font-family:'IBM Plex Sans Thai',sans-serif;font-size:11.5px;color:#92400e;line-height:1.55">
-      ⚠ <b>อ่านอย่างไรให้ถูก:</b> ทดสอบย้อนหลังแบบ out-of-sample แล้ว เส้นนี้ <b>ยังไม่ชนะวิธี "ยึดราคาเดือนก่อน"</b> (ค่าคลาดเคลื่อนเฉลี่ย <span id="sc-mae"></span>)
-      ตารางนี้จึงเป็น <b>"ถ้าบราซิลลงเท่านี้ เราจะอยู่ตรงไหน"</b> ไว้วางแผนรับมือ — <u>ไม่ใช่คำทำนายว่าบราซิลจะลง</u> และไม่ควรใช้เป็นตัวเลขยืนยันกับลูกค้า
+      ⚠ <b>อ่านอย่างไรให้ถูก:</b> ทดสอบย้อนหลังแบบ out-of-sample แล้ว (ค่าคลาดเคลื่อนเฉลี่ย <span id="sc-mae"></span>)
+      — ตั้งแต่เปลี่ยนมาใช้ FOB เฉพาะสะโพกไร้กระดูก เส้นนี้ <b>เฉือนชนะวิธี "ยึดราคาเดือนก่อน" ได้นิดเดียว</b> ห่างกันแค่ ~3% บนจุดทดสอบ 15 จุด <b>ยังไม่พอจะเรียกว่าแม่นกว่าจริง</b>
+      (ก่อนหน้านี้ใช้ FOB เฉลี่ยรวมทุกชิ้นส่วน แพ้อยู่ 203 ต่อ 192) · ตารางนี้จึงเป็น <b>"ถ้าบราซิลลงเท่านี้ เราจะอยู่ตรงไหน"</b> ไว้วางแผนรับมือ — <u>ไม่ใช่คำทำนายว่าบราซิลจะลง</u> และไม่ควรใช้เป็นตัวเลขยืนยันกับลูกค้า
     </div>
   </div>
 
@@ -1903,9 +1904,12 @@ function _iT7(){
 // ───────────────────────────────────────────────────────────────
 var BLK_HIST=[2775,2725,2750,2750,2775,2850,2875,2800,2700,2650,2600,2500,
               2500,2525,2600,2700,2850,2900,2875,2900,2875,2750,2900,3050]; // 2567-01..2568-12
-var FOB_JP=[1.9122,2.0002,1.9578,1.9395,1.8594,1.8859,1.9300,1.9722,1.9903,1.9664,1.9220,1.8478,
-            1.8436,1.8677,1.9333,2.0246,2.1202,2.1596,2.1127,2.1296,2.1695,2.1987,2.2252,2.2802,
-            2.3552,2.4674,2.5078,2.6003,2.6724,2.7804,2.7030,2.5974,2.4237,2.2283,2.2142];      // 2567-01.. (USD/กก.)
+// FOB = เฉพาะ HS 0207.14.23 "Boneless chicken thighs and drumsticks, frozen" = สะโพกไร้กระดูก
+// (ตัวเดียวกับ BLK ที่เราขาย ~90% ของปริมาณบราซิล→ญี่ปุ่น) ไม่ใช่ค่าเฉลี่ยรวมทุกชิ้นส่วนอีกต่อไป
+// ศุลกากรบราซิลเพิ่งแยกรหัสย่อยนี้ตั้งแต่ ส.ค. 2567 → ข้อมูลเริ่ม ก.ย. 2567 (8 เดือนแรกเป็น null)
+var FOB_JP=[null,null,null,null,null,null,null,null,1.9741,1.9461,1.8939,1.8389,
+            1.8339,1.8651,1.9167,2.0370,2.1279,2.1854,2.1377,2.1555,2.1734,2.2108,2.2362,2.3102,
+            2.4107,2.5158,2.5849,2.6921,2.7596,2.8544,2.7765,2.6670,2.4652,2.2578,2.2201];      // 2567-01.. (USD/กก.) · ส.ค.68 = เฉลี่ยคั่นกลาง (ไฟล์เดือนนั้นไม่มีตารางแยกชิ้นส่วน)
 function _scenario(jpBlk){
   var px=BLK_HIST.concat(jpBlk||[]);                       // ราคาเราตั้งแต่ 2567-01
   // คู่ข้อมูล: FOB เดือนก่อน -> ราคาเราเดือนนี้ (ตรวจแล้วว่า lag 1 ให้ความสัมพันธ์สูงสุด)
@@ -1926,11 +1930,12 @@ function _scenario(jpBlk){
   var sd=Math.sqrt(ss/n), band=Math.round(1.28*sd);
   // ทดสอบ out-of-sample แบบเดินหน้า เทียบกับ naive (ยึดราคาเดือนก่อน)
   var em=0,en=0,c=0;
-  for(var k=18;k<n;k++){ var g=fit(X.slice(0,k),Y.slice(0,k));
+  for(var k=12;k<n;k++){ var g=fit(X.slice(0,k),Y.slice(0,k));
     em+=Math.abs((g.a+g.b*X[k])-Y[k]); en+=Math.abs(Y[k-1]-Y[k]); c++; }
   var maeM=c?Math.round(em/c):null, maeN=c?Math.round(en/c):null;
 
-  var fLast=FOB_JP[FOB_JP.length-1], fMin=Math.min.apply(null,FOB_JP);
+  var _fv=[];for(var i=0;i<FOB_JP.length;i++){if(FOB_JP[i]!=null)_fv.push(FOB_JP[i]);}
+  var fLast=_fv[_fv.length-1], fMin=Math.min.apply(null,_fv);   // ข้ามเดือนที่ยังไม่มีข้อมูล (null จะถูกตีเป็น 0)
   var scen=[
     {l:'FOB ทรงที่ '+fLast.toFixed(2),            v:fLast,      t:'ของยังล้นแต่บราซิลไม่ลดเพิ่ม'},
     {l:'บราซิลลดอีก 5%',                           v:fLast*0.95, t:'กรณีหลักถ้าสต๊อกยังไม่ระบาย'},
@@ -1957,7 +1962,8 @@ function _scenario(jpBlk){
   var onLine=Math.round((f.a+f.b*fLast)/10)*10;
   var nt=document.getElementById('sc-note');
   if(nt)nt.innerHTML='ราคาล่าสุดที่เราขายจริง <b>'+lastPx.toLocaleString()+'</b> USD/ตัน เทียบกับเส้นที่ '+onLine.toLocaleString()
-    +' — '+(lastPx<onLine?'<b style="color:#b91c1c">ต่ำกว่าเส้นแล้ว</b> คือรับรู้ข่าวร้ายไปบางส่วน':'<b>ยังอยู่เหนือเส้น</b> ยังมีช่องให้ลงตามบราซิล')
+    +' — '+(Math.abs(lastPx-onLine)<=30?'<b>อยู่บนเส้นพอดี</b> คือราคาเราสะท้อน FOB บราซิลไปครบแล้ว'
+            :(lastPx<onLine?'<b style="color:#b91c1c">ต่ำกว่าเส้นแล้ว</b> คือรับรู้ข่าวร้ายไปบางส่วน':'<b>ยังอยู่เหนือเส้น</b> ยังมีช่องให้ลงตามบราซิล'))
     +'<br><b>สรุปตัวเลขเดียว:</b> ถ้าสต๊อกยังไม่ลด ให้วางแผนที่ <b style="color:#b45309">'
     +(Math.round((f.a+f.b*fLast*0.90)/50)*50).toLocaleString()+'–'+(Math.round((f.a+f.b*fLast*0.95)/50)*50).toLocaleString()
     +'</b> เป็นกรณีหลัก และกันเผื่อถึง <b style="color:#b91c1c">'+(Math.round((f.a+f.b*fMin)/50)*50+100).toLocaleString()
@@ -1975,7 +1981,7 @@ function _scenario(jpBlk){
     a2.push(px[i]==null?null:px[i]);
     b2.push(FOB_JP[i]==null?null:Math.round(FOB_JP[i]*1000));
   }
-  mkLine('c-scen',labs,[lds('ราคา BLK ที่เราขายจริง',a2,'#2563a8'),lds('FOB บราซิล→ญี่ปุ่น (USD/ตัน)',b2,'#dc2626')]);
+  mkLine('c-scen',labs,[lds('ราคา BLK ที่เราขายจริง',a2,'#2563a8'),lds('FOB สะโพกไร้กระดูก บราซิล→ญี่ปุ่น (USD/ตัน)',b2,'#dc2626')]);
 }
 
 function _iT8(){
